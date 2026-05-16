@@ -7,6 +7,7 @@
   <meta name="description" content="WIZARD is a community-driven project on Solana. $MAGIC is the currency — 0% tax, pure community magic." />
   <meta property="og:title" content="WIZARD — $MAGIC on Solana" />
   <meta property="og:description" content="Community-driven Solana project. 0% tax. The magic is in the community." />
+  <meta property="og:image" content="src/assets/wizard-hero.jpeg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="WIZARD — $MAGIC on Solana" />
   <meta name="twitter:description" content="Wizard is a community-driven token on Solana, blending magic, memes, and utility." />
@@ -16,6 +17,7 @@
   <link rel="stylesheet" href="src/styles.css" />
 </head>
 <body>
+
   <!-- Loading Screen / Portal Gate -->
   <div id="portal-gate" class="portal-gate">
     <div class="portal-veil"></div>
@@ -24,12 +26,7 @@
     <div class="portal-content">
       <div class="sigil-wrapper">
         <div class="sigil-glow"></div>
-        <img
-          src="src/assets/wizard-sigil.png"
-          alt="The Wizard sigil of Astralis"
-          class="sigil-img float"
-          onerror="this.src='src/assets/wizard-sigil-fallback.svg'"
-        />
+        <img src="src/assets/wizard-hero.jpeg" alt="The Wizard" class="sigil-img float" />
       </div>
       <div class="portal-label">The Portal is opening</div>
       <div class="portal-title">ASTRALIS</div>
@@ -44,11 +41,12 @@
   <nav class="nav" id="nav">
     <div class="nav-inner">
       <div class="nav-logo">
-        <img src="src/assets/wizard-icon.png" alt="Wizard" class="nav-icon" onerror="this.style.display='none'" />
+        <img src="src/assets/wizard-hero.jpeg" alt="Wizard" class="nav-icon" />
         <span class="nav-name">WIZARD</span>
       </div>
       <div class="nav-links">
         <a href="#about" class="nav-link">About</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
         <a href="#tokenomics" class="nav-link">Tokenomics</a>
         <a href="#community" class="nav-link">Community</a>
         <a href="https://twitter.com/WizardMagicSol" target="_blank" rel="noopener" class="nav-link nav-link-twitter">
@@ -59,17 +57,20 @@
   </nav>
 
   <main>
-    <!-- HERO: Image first, then text -->
+    <!-- ===================== HERO: IMAGE FIRST, THEN TEXT ===================== -->
     <section class="hero" id="hero">
+
+      <!-- 1. IMAGE AT TOP -->
       <div class="hero-image-wrap">
         <div class="hero-img-glow"></div>
         <img
           src="src/assets/wizard-hero.jpeg"
-          alt="Wizard — The Magic is in the Community"
-          class="hero-img"
-          onerror="this.src='src/assets/wizard-sigil.png'"
+          alt="WIZARD — The Magic is in the Community"
+          class="hero-img float"
         />
       </div>
+
+      <!-- 2. TEXT BELOW IMAGE -->
       <div class="hero-text">
         <div class="hero-eyebrow">Community-Driven · Solana</div>
         <h1 class="hero-title">
@@ -100,7 +101,7 @@
       <div class="container">
         <div class="contract-box">
           <div class="contract-label">Contract Address</div>
-          <div class="contract-address" id="contract-addr">
+          <div class="contract-address">
             <span id="ca-text">Coming Soon</span>
             <button class="copy-btn" onclick="copyCA()" aria-label="Copy contract address">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
@@ -143,6 +144,35 @@
             <div class="about-icon">⧫</div>
             <h3>Renounced</h3>
             <p>Contract renounced. Liquidity locked. The wizard has cast the final spell — the community is in control.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div class="rune-line"></div>
+          <h2 class="section-title">The World of Wizard</h2>
+          <div class="rune-line"></div>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-item--wide">
+            <img src="src/assets/wizard-market.jpeg" alt="The Arcane Market" />
+            <div class="gallery-caption">The Arcane Market</div>
+          </div>
+          <div class="gallery-item">
+            <img src="src/assets/wizard-castle.jpeg" alt="Knowledge is Power" />
+            <div class="gallery-caption">Knowledge is Power</div>
+          </div>
+          <div class="gallery-item">
+            <img src="src/assets/wizard-community.jpeg" alt="The Community Gathers" />
+            <div class="gallery-caption">The Community Gathers</div>
+          </div>
+          <div class="gallery-item gallery-item--wide">
+            <img src="src/assets/wizard-tavern.jpeg" alt="Good Friends. Great Quests." />
+            <div class="gallery-caption">Good Friends. Great Quests.</div>
           </div>
         </div>
       </div>
@@ -196,7 +226,7 @@
             Telegram
           </a>
           <a href="https://dexscreener.com" target="_blank" rel="noopener" class="social-btn social-dex">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
             DexScreener
           </a>
         </div>
@@ -208,6 +238,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-logo">
+        <img src="src/assets/wizard-hero.jpeg" alt="Wizard" class="footer-icon" />
         <span class="footer-wizard">WIZARD</span>
         <span class="footer-magic">$MAGIC</span>
       </div>
