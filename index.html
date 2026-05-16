@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WIZARD — $MAGIC on Solana · The Magic is in the Community</title>
+  <meta name="description" content="WIZARD is a community-driven project on Solana. $MAGIC is the currency — 0% tax, pure community magic." />
+  <meta property="og:title" content="WIZARD — $MAGIC on Solana" />
+  <meta property="og:description" content="Community-driven Solana project. 0% tax. The magic is in the community." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WIZARD — $MAGIC on Solana" />
+  <meta name="twitter:description" content="Wizard is a community-driven token on Solana, blending magic, memes, and utility." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <!-- Loading Screen / Portal Gate -->
+  <div id="portal-gate" class="portal-gate">
+    <div class="portal-veil"></div>
+    <div class="gate-left"></div>
+    <div class="gate-right"></div>
+    <div class="portal-content">
+      <div class="sigil-wrapper">
+        <div class="sigil-glow"></div>
+        <img
+          src="src/assets/wizard-sigil.png"
+          alt="The Wizard sigil of Astralis"
+          class="sigil-img float"
+          onerror="this.src='src/assets/wizard-sigil-fallback.svg'"
+        />
+      </div>
+      <div class="portal-label">The Portal is opening</div>
+      <div class="portal-title">ASTRALIS</div>
+    </div>
+  </div>
+
+  <!-- Stars background -->
+  <div class="stars-bg" id="stars-bg"></div>
+  <div class="aurora"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <img src="src/assets/wizard-icon.png" alt="Wizard" class="nav-icon" onerror="this.style.display='none'" />
+        <span class="nav-name">WIZARD</span>
+      </div>
+      <div class="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#tokenomics" class="nav-link">Tokenomics</a>
+        <a href="#community" class="nav-link">Community</a>
+        <a href="https://twitter.com/WizardMagicSol" target="_blank" rel="noopener" class="nav-link nav-link-twitter">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.258 5.63 5.906-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO: Image first, then text -->
+    <section class="hero" id="hero">
+      <div class="hero-image-wrap">
+        <div class="hero-img-glow"></div>
+        <img
+          src="src/assets/wizard-hero.jpeg"
+          alt="Wizard — The Magic is in the Community"
+          class="hero-img"
+          onerror="this.src='src/assets/wizard-sigil.png'"
+        />
+      </div>
+      <div class="hero-text">
+        <div class="hero-eyebrow">Community-Driven · Solana</div>
+        <h1 class="hero-title">
+          <span class="title-wizard">WIZARD</span>
+          <span class="title-magic">$MAGIC</span>
+        </h1>
+        <p class="hero-tagline">The Magic is in the Community</p>
+        <p class="hero-desc">
+          A 100% community-driven token on Solana. No team allocation.
+          No VC. No presale. Just pure, on-chain magic.
+        </p>
+        <div class="hero-cta">
+          <a href="#buy" class="btn btn-primary">Buy $MAGIC</a>
+          <a href="#about" class="btn btn-ghost">Learn More</a>
+        </div>
+        <div class="hero-badge">
+          <span class="badge-item">0% Tax</span>
+          <span class="badge-sep">·</span>
+          <span class="badge-item">Renounced</span>
+          <span class="badge-sep">·</span>
+          <span class="badge-item">Solana</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTRACT ADDRESS -->
+    <section class="contract-section" id="buy">
+      <div class="container">
+        <div class="contract-box">
+          <div class="contract-label">Contract Address</div>
+          <div class="contract-address" id="contract-addr">
+            <span id="ca-text">Coming Soon</span>
+            <button class="copy-btn" onclick="copyCA()" aria-label="Copy contract address">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            </button>
+          </div>
+          <div class="dex-links">
+            <a href="#" class="dex-btn">Jupiter</a>
+            <a href="#" class="dex-btn">Raydium</a>
+            <a href="#" class="dex-btn">DexScreener</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="rune-line"></div>
+          <h2 class="section-title">The Lore</h2>
+          <div class="rune-line"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-icon">✦</div>
+            <h3>Pure Community</h3>
+            <p>No team. No VCs. No presale. WIZARD belongs to the community — forged by those who believe in the magic.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">⟁</div>
+            <h3>0% Tax</h3>
+            <p>Every trade is clean. No hidden fees siphoning your $MAGIC. What you buy is what you hold.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">◈</div>
+            <h3>On Solana</h3>
+            <p>Lightning-fast, low-cost transactions powered by the Solana blockchain. The fastest chain for the most magical community.</p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">⧫</div>
+            <h3>Renounced</h3>
+            <p>Contract renounced. Liquidity locked. The wizard has cast the final spell — the community is in control.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOKENOMICS -->
+    <section class="tokenomics-section" id="tokenomics">
+      <div class="container">
+        <div class="section-header">
+          <div class="rune-line"></div>
+          <h2 class="section-title">Tokenomics</h2>
+          <div class="rune-line"></div>
+        </div>
+        <div class="tokenomics-grid">
+          <div class="token-stat">
+            <div class="token-num">1B</div>
+            <div class="token-label">Total Supply</div>
+          </div>
+          <div class="token-stat">
+            <div class="token-num">0%</div>
+            <div class="token-label">Tax</div>
+          </div>
+          <div class="token-stat">
+            <div class="token-num">100%</div>
+            <div class="token-label">Community</div>
+          </div>
+          <div class="token-stat">
+            <div class="token-num">🔥</div>
+            <div class="token-label">LP Burned</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section class="community-section" id="community">
+      <div class="container">
+        <div class="section-header">
+          <div class="rune-line"></div>
+          <h2 class="section-title">Join the Coven</h2>
+          <div class="rune-line"></div>
+        </div>
+        <p class="community-desc">The magic grows stronger with every wizard. Join the community and be part of the legend.</p>
+        <div class="social-links">
+          <a href="https://twitter.com/WizardMagicSol" target="_blank" rel="noopener" class="social-btn social-twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.258 5.63 5.906-5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            Twitter / X
+          </a>
+          <a href="https://t.me/WizardMagicSol" target="_blank" rel="noopener" class="social-btn social-telegram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.24 13.911l-2.96-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.908.648z"/></svg>
+            Telegram
+          </a>
+          <a href="https://dexscreener.com" target="_blank" rel="noopener" class="social-btn social-dex">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            DexScreener
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">
+        <span class="footer-wizard">WIZARD</span>
+        <span class="footer-magic">$MAGIC</span>
+      </div>
+      <p class="footer-disclaimer">
+        $MAGIC is a community meme token on Solana. Not financial advice.
+        Always DYOR. The magic is real but markets are not.
+      </p>
+      <p class="footer-copy">© 2025 WIZARD Community · Built by the Coven</p>
+    </div>
+  </footer>
+
+  <script src="src/main.js"></script>
+</body>
+</html>
